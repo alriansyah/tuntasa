@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-secondary: #475569;
+  --color-inverse: #ffffff;
+  
+  --color-brand-teal: #0f766e;
+  --color-brand-teal-hover: #115e59;
+  --color-brand-teal-light: #ccfbf1;
+  
+  --color-surface: #f8fafc;
+  --color-surface-hover: #f1f5f9;
+
+  --color-border-subtle: #e2e8f0;
+  
+  --color-status-todo: #94a3b8;
+  --color-status-progress: #0284c7;
+  --color-status-done: #16a34a;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-primary font-sans antialiased;
+  }
+}
