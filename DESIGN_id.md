@@ -1,7 +1,7 @@
-# Arahan Desain (*Design Direction*): ProjectHub
+# Arahan Desain (*Design Direction*): Tuntasa
 
 ## 1. Identitas & Konsep
-ProjectHub adalah alat manajemen proyek web profesional untuk tim skala kecil hingga menengah (5-30 orang). Aplikasi ini memangkas kebisingan dari percakapan *chat* dan *spreadsheet* yang tersebar, menyediakan satu sumber kebenaran (sumber informasi tunggal) untuk mengetahui siapa mengerjakan apa, kapan tenggat waktunya, dan apa saja yang sudah selesai.
+Tuntasa adalah alat manajemen proyek web profesional untuk tim skala kecil hingga menengah (5-30 orang). Aplikasi ini memangkas kebisingan dari percakapan *chat* dan *spreadsheet* yang tersebar, menyediakan satu sumber kebenaran (sumber informasi tunggal) untuk mengetahui siapa mengerjakan apa, kapan tenggat waktunya, dan apa saja yang sudah selesai.
 
 **Filosofi Desain**: "Kejelasan di atas Dekorasi."
 Desain ini harus terasa seperti alat yang dapat diandalkan dan berkinerja tinggi, bukan sekadar trik pemasaran. Kita menolak estetika AI generik (*glowing purple gradients*, *excessive glassmorphism*, *forced bento grids*). Sebagai gantinya, kita mengandalkan tipografi yang kuat, jarak yang presisi, dan hierarki yang fungsional.

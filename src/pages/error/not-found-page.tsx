@@ -12,7 +12,7 @@ export default function NotFoundPage() {
       <div className="w-full max-w-lg mx-auto text-center">
         <Link to="/" className="inline-flex items-center gap-2 text-xl font-bold text-primary mb-12 hover:opacity-80 transition-opacity">
           <LayoutDashboard className="w-6 h-6 text-brand-teal" />
-          ProjectHub
+          Tuntasa
         </Link>
         
         <p className="text-brand-teal font-semibold tracking-wide uppercase text-sm mb-2">Error 404</p>

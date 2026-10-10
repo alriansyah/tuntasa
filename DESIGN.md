@@ -1,7 +1,7 @@
-# Design Direction: ProjectHub
+# Design Direction: Tuntasa
 
 ## 1. Identity & Concept
-ProjectHub is a professional web project management tool for small to medium teams (5-30 people). It cuts through the noise of scattered chats and spreadsheets, providing a single source of truth for who is doing what, when it's due, and what is finished. 
+Tuntasa is a professional web project management tool for small to medium teams (5-30 people). It cuts through the noise of scattered chats and spreadsheets, providing a single source of truth for who is doing what, when it's due, and what is finished. 
 
 **Design Philosophy**: "Clarity over Decoration."
 The design must feel like a reliable, high-performance tool, not a marketing gimmick. We reject generic AI aesthetics (glowing purple gradients, excessive glassmorphism, forced bento grids). Instead, we rely on strong typography, precise spacing, and functional hierarchy.

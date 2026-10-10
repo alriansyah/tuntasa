@@ -10,7 +10,7 @@ export default function RegisterPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
-    // TODO: Implement actual registration based on ProjectHub OpenAPI
+    // TODO: Implement actual registration based on Tuntasa OpenAPI
     // Example: POST /auth/register
     setTimeout(() => {
       setIsLoading(false);
@@ -23,11 +23,11 @@ export default function RegisterPage() {
       <div className="mb-8 flex flex-col items-center sm:items-start text-center sm:text-left">
         <Link to="/" className="flex items-center gap-2 text-xl font-bold text-primary mb-8 hover:opacity-80 transition-opacity">
           <LayoutDashboard className="w-6 h-6 text-brand-teal" />
-          ProjectHub
+          Tuntasa
         </Link>
         <h1 className="text-2xl sm:text-3xl font-semibold text-primary tracking-tight mb-2">Mulai perjalanan Anda</h1>
         <p className="text-secondary text-sm sm:text-base">
-          Buat akun ProjectHub gratis dan kelola tim Anda.
+          Buat akun Tuntasa gratis dan kelola tim Anda.
         </p>
       </div>
 

@@ -148,7 +148,7 @@ export default function LandingPage() {
         <nav aria-label="Main Navigation" className="w-full max-w-7xl mx-auto px-4 sm:px-6 h-16 flex justify-between items-center">
           <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
             <LayoutDashboard className="w-6 h-6 text-brand-teal" />
-            ProjectHub
+            Tuntasa
           </Link>
           <div className="flex gap-3 sm:gap-4 lg:gap-8 items-center">
             <div className="hidden lg:flex gap-8 items-center">
@@ -185,7 +185,7 @@ export default function LandingPage() {
             </FadeIn>
             <FadeIn delay={0.1}>
               <p className="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
-                ProjectHub memangkas kebisingan dari percakapan chat dan spreadsheet yang tersebar. Satu sumber kebenaran untuk mengetahui siapa mengerjakan apa, kapan tenggat waktunya, dan apa yang sudah selesai.
+                Tuntasa memangkas kebisingan dari percakapan chat dan spreadsheet yang tersebar. Satu sumber kebenaran untuk mengetahui siapa mengerjakan apa, kapan tenggat waktunya, dan apa yang sudah selesai.
               </p>
             </FadeIn>
             <FadeIn delay={0.2} className="flex flex-col sm:flex-row justify-center gap-4 w-full sm:w-auto px-4 sm:px-0">
@@ -216,7 +216,7 @@ export default function LandingPage() {
                   </div>
                   <div className="absolute left-1/2 -translate-x-1/2 flex items-center gap-2 text-xs font-medium text-secondary bg-white px-3 py-1.5 rounded-md border border-border-subtle shadow-sm">
                     <ShieldCheck className="w-3.5 h-3.5 text-brand-teal" />
-                    projecthub.app
+                    Tuntasa.app
                   </div>
                 </div>
                 
@@ -310,7 +310,7 @@ export default function LandingPage() {
           <div className="w-full max-w-7xl mx-auto px-6">
             <FadeIn className="text-center mb-12 md:mb-16">
               <h2 className="text-3xl sm:text-4xl font-semibold text-primary mb-4 tracking-tight">Dirancang untuk Profesional</h2>
-              <p className="text-secondary text-lg max-w-2xl mx-auto">Kami tidak membuat mainan. ProjectHub dibangun dengan arsitektur tangguh untuk menangani beban kerja nyata tim Anda.</p>
+              <p className="text-secondary text-lg max-w-2xl mx-auto">Kami tidak membuat mainan. Tuntasa dibangun dengan arsitektur tangguh untuk menangani beban kerja nyata tim Anda.</p>
             </FadeIn>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -407,7 +407,7 @@ export default function LandingPage() {
             <FadeIn className="flex-1" delay={0.2}>
               <h2 className="text-3xl sm:text-4xl font-semibold text-white mb-6 tracking-tight">Keamanan Tingkat Enterprise</h2>
               <p className="text-lg text-slate-400 mb-6 leading-relaxed">
-                Aplikasi B2B menuntut privasi absolut. ProjectHub menggunakan manajemen sesi berbasis cookie <code className="text-white bg-white/10 px-1.5 py-0.5 rounded">HttpOnly</code> untuk mencegah serangan sisi klien, dikombinasikan dengan token CSRF.
+                Aplikasi B2B menuntut privasi absolut. Tuntasa menggunakan manajemen sesi berbasis cookie <code className="text-white bg-white/10 px-1.5 py-0.5 rounded">HttpOnly</code> untuk mencegah serangan sisi klien, dikombinasikan dengan token CSRF.
               </p>
               <ul className="space-y-4 mb-8">
                 {['Isolasi data antar Workspace', 'Role-Based Access Control (RBAC) granular', 'Koneksi API tervalidasi Origin'].map((item, i) => (
@@ -429,7 +429,7 @@ export default function LandingPage() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex items-center gap-2 text-xl font-bold text-primary hover:opacity-80 transition-opacity">
               <LayoutDashboard className="w-6 h-6 text-brand-teal" />
-              ProjectHub
+              Tuntasa
             </Link>
             <nav className="flex flex-wrap justify-center gap-4 sm:gap-8" aria-label="Footer Navigation">
               <a href="#" className="text-sm font-medium text-secondary hover:text-primary transition-colors">Produk</a>
@@ -439,7 +439,7 @@ export default function LandingPage() {
             </nav>
           </div>
           <div className="mt-8 pt-8 border-t border-border-subtle text-center text-sm text-secondary">
-            &copy; {new Date().getFullYear()} ProjectHub. Didesain untuk manajemen proyek yang nyata.
+            &copy; {new Date().getFullYear()} Tuntasa. Didesain untuk manajemen proyek yang nyata.
           </div>
         </div>
       </footer>
