@@ -25,3 +25,5 @@ dist-ssr
 
 # Docs
 docs/superpowers
+# Added by code-review-graph
+.code-review-graph/
